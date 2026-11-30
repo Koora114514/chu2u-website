@@ -299,5 +299,20 @@ window.CHU2U_RECORDS = [
        cat:"直播切片 · CLIP", t:"【羽啾chu2u】不会让你们听我打ow的😡我能不知道你们想听什么吗", d:"【羽啾chu2u】不会让你们听我打ow的😡我能不知道你们想听什么吗", date:"11月17日 · 看切片 →"},
       {kind:"video", uid:"523220443", link:"https://www.bilibili.com/video/BV17csA6iEfk", cover:"images/records/item16-5.jpg",
        cat:"直播切片 · CLIP", t:"【羽啾chu2u】被小孩姐问姐姐你看鬼灭吗，被当成同龄人了。姐姐你看羽啾吗？看羽啾这小孩也就废了", d:"【羽啾chu2u】被小孩姐问姐姐你看鬼灭吗，被当成同龄人了。姐姐你看羽啾吗？看羽啾这小孩也就废了", date:"11月16日 · 看切片 →"}
+    ] },
+  { no:17, tag:"第17期 · 周观测", title:"本周观测速报",
+    range:"2026.11.23 – 2026.11.29", cover:"images/records/issue17.jpg", stamp:"记录·入库",
+    lead:"本周观测站收到 5 条信号，最热的是《【羽啾chu2u】qrmf半夜喝大酒突击…》（播放 26044）。",
+    items:[
+      {kind:"video", uid:"523220443", link:"https://www.bilibili.com/video/BV1Gs18zqETp", cover:"images/records/item17-1.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】qrmf半夜喝大酒突击羽啾直接把两人直播间全爆破了，你绒姐N不NB吧就问你", d:"【羽啾chu2u】qrmf半夜喝大酒突击羽啾直接把两人直播间全爆破了，你绒姐N不NB吧就问你", date:"11月28日 · 看切片 →"},
+      {kind:"video", uid:"359949721", link:"https://www.bilibili.com/video/BV1L718zGELh", cover:"images/records/item17-2.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】犬绒mofu醉酒连线羽啾:你要和我创办合体吗🥺🥺🥺", d:"【羽啾chu2u】犬绒mofu醉酒连线羽啾:你要和我创办合体吗🥺🥺🥺", date:"11月28日 · 看切片 →"},
+      {kind:"video", uid:"3493136061958689", link:"https://www.bilibili.com/video/BV1otyrzgEUP", cover:"images/records/item17-3.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】大家难道都是雏南吗？", d:"【羽啾chu2u】大家难道都是雏南吗？", date:"11月25日 · 看切片 →"},
+      {kind:"video", uid:"417365093", link:"https://www.bilibili.com/video/BV1hJyQz4EWc", cover:"images/records/item17-4.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】宇宙猫来给羽啾的臭袜子一起施加变美味的魔法吧😽😽😽", d:"【羽啾chu2u】宇宙猫来给羽啾的臭袜子一起施加变美味的魔法吧😽😽😽", date:"11月24日 · 看切片 →"},
+      {kind:"video", uid:"10398336", link:"https://www.bilibili.com/video/BV1dmyQzTE28", cover:"images/records/item17-5.jpg",
+       cat:"联动 · COLLAB", t:"绿白这波拉扯你看懂了吗？【小松绿Viridis/羽啾chu2u】", d:"绿白这波拉扯你看懂了吗？【小松绿Viridis/羽啾chu2u】", date:"11月24日 · 看切片 →"}
     ] }
 ];
