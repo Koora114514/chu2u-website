@@ -133,4 +133,12 @@ window.CHU2U_CAT = [
    t:"羽啾 chu2u", d:"夜明けと蛍光", date:"2026年9月27日"},
   {kind:"art", uid:"775550", link:"//www.bilibili.com/opus/1252671926835347473", cover:"images/nyan/a33.jpg",
    t:"", d:"白濑玲_", date:"2026年9月27日"},
+  {kind:"art", uid:"137700370", link:"https://www.bilibili.com/opus/1252280049735827506", cover:"images/nyan/a26.jpg",
+   t:"羽啾chu2u", d:"黄鱼鼠条", date:"2026年9月26日"},
+  {kind:"art", uid:"33747490", link:"https://www.bilibili.com/opus/1251989898898964483", cover:"images/nyan/a27.jpg",
+   t:"祝大家中秋快乐呀！", d:"海圻圻圻", date:"2026年9月25日"},
+  {kind:"art", uid:"23237220", link:"https://www.bilibili.com/opus/1251988120759435268", cover:"images/nyan/a28.jpg",
+   t:"宇宙猫月饼！应该是什么口味的？", d:"灲秘书", date:"2026年9月25日"},
+  {kind:"art", uid:"393767790", link:"https://www.bilibili.com/opus/1250566185955622917", cover:"images/nyan/a29.jpg",
+   t:"（图帖·无文字，上传前请改标题）", d:"瞬噬魔王点肠粉LZX", date:"2026年9月22日"},
 ];

@@ -3,28 +3,26 @@
  * 本文件是标准 JSON 格式（键名都带引号），**推荐用 维护\猫猫管理\ 的
  * 「🏠 首页与公开档案」页编辑**——手改也行，但注意别漏引号/逗号，否则整段读不出来。
  *
- * 结构说明：
+ * 结构（各字段含义）：
  *   hero.kicker / kickerEn   首屏左上角「宇宙特典期刊 / UNIVERSE SPECIAL EDITION」
- *   hero.title               大标题「宇宙观测中心」
- *   hero.typed               打字机简介：full = 完整句子，hl = 其中要高亮加大的那串字
- *   hero.chips               状态胶囊（图标 + 名称 + 内容），可增删
- *   hero.swatch              应援色胶囊（label + color）
- *   hero.buttons             按钮（text 文字 / href 链接 / cls = ghost|sky|空）
- *   hero.tagChip             二创话题 tag 胶囊（text + href）
- *   hero.floaters / butterfly   首屏右侧飘着的装饰 emoji
- *   hero.slides              立绘轮播（img 图片路径 / alt / cap 说明；q:true = 大像素问号占位）
- *   about.*                  公开档案：badge 角标 / avatar 立绘 / name+nameEm 名字 /
- *                            species 一行身份 / bio 自我介绍 / list 资料表 /
- *                            likes 喜恶表分组 / tags 标签
- *   about.list 每项：k 名称；v 普通值；或 link{href,text,img} 带链接与配图；
- *                    或 chips[{t 文字, img 可选小图}, ...] 一排小胶囊；
- *                    或 special:"likes"（这一行的内容取自 about.likes 喜恶表）
- *   about.likes 每组：h 分组标题；items 每行 {b 加粗前缀, t 内容}
+ *   hero.title               大标题
+ *   hero.typed               打字机简介：full = 完整句子，hl = 其中高亮加大的那串字
+ *   hero.chips               状态胶囊 [{icon, label, value}]
+ *   hero.swatch              应援色胶囊 {label, color}
+ *   hero.buttons             按钮 [{text, href, cls=ghost|sky|空, ext=true 新窗口}]
+ *   hero.tagChip             二创话题 tag 胶囊 {text, href}
+ *   hero.floaters/butterfly  首屏右侧飘着的装饰 emoji
+ *   hero.slides              立绘轮播 [{img, alt, cap} 或 {q:true, cap}]
+ *   about.*                  公开档案：badge/avatar/name/nameEm/species/bio/
+ *                            list（资料表）/likes（喜恶表）/tags（标签）
+ *   about.list 每项：{k, v} 普通行；或 {k, link:{href,text,img}}；或 {k, chips:[{t,img}]}；
+ *                    或 {k, special:"likes"}（内容取自 about.likes）
+ *   about.likes 每组：{h, items:[{b 加粗前缀, t 内容}]}
  *
- * 注意：UPDATED **兼作立绘/配图的缓存版本号**（页面给图片地址加的 ?v= 就是它，
+ * 注意：UPDATED **兼作立绘等图片的缓存版本号**（页面给图片地址加的 ?v= 就是它，
  *      图片缓存 7 天）——换图后要改成新的时间，猫猫管理台会自动做。
  */
-window.CHU2U_PROFILE_UPDATED = "2026-10-11 23:53";
+window.CHU2U_PROFILE_UPDATED = "2026-11-27 22:37";
 
 window.CHU2U_PROFILE = {
  "hero": {
@@ -55,17 +53,20 @@ window.CHU2U_PROFILE = {
    {
     "text": "▶ 玩一局俄罗斯方块",
     "href": "tetris.html",
-    "cls": ""
+    "cls": "",
+    "ext": false
    },
    {
     "text": "📼 啾啾特辑！",
     "href": "#works",
-    "cls": "ghost"
+    "cls": "ghost",
+    "ext": false
    },
    {
     "text": "🎧 陪啾啾听！",
     "href": "playlist.html",
-    "cls": "ghost"
+    "cls": "ghost",
+    "ext": false
    },
    {
     "text": "📺 进入B站主页",
@@ -88,23 +89,27 @@ window.CHU2U_PROFILE = {
   "slides": [
    {
     "img": "images/探险啾.png",
+    "cap": "外出考察ing · 探险啾！",
     "alt": "探险啾",
-    "cap": "外出考察ing · 探险啾！"
+    "q": false
    },
    {
     "img": "images/宅尼特啾.png",
-    "alt": "宅尼特啾",
-    "cap": "好舒服啊~ · 家里蹲啾"
+    "cap": "好舒服啊~ · 家里蹲啾",
+    "alt": "探险啾",
+    "q": false
    },
    {
-    "q": true,
-    "cap": "我是谁？· 你猜啾！"
+    "img": "",
+    "cap": "我是谁？· 你猜啾！",
+    "alt": "探险啾",
+    "q": true
    }
   ]
  },
  "about": {
   "badge": "羽啾CHU2U · 出道立绘",
-  "avatar": "images/探险啾-立绘.webp",
+  "avatar": "images/探险啾-立绘.png",
   "name": "羽啾 chu2u",
   "nameEm": "VirtuaReal · 二十八期生",
   "species": "诞生在地球的外星人！",
@@ -148,8 +153,8 @@ window.CHU2U_PROFILE = {
     "v": "",
     "chips": [
      {
-      "t": "3W订阅！",
-      "img": ""
+      "t": "3W订阅（已达成）",
+      "img": "images/profile/chip1-10.webp"
      },
      {
       "t": "办3D回",
@@ -253,6 +258,7 @@ window.CHU2U_PROFILE = {
    "#社恐",
    "#萝莉",
    "#VirtuaReal 二十八期"
-  ]
+  ],
+  "chips": []
  }
 };
