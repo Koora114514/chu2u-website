@@ -11863,39 +11863,6 @@ window.CHU2U_SONGS = [
   "audioStatus": "missing"
  },
  {
-  "key": "699719371",
-  "title": "Luna Say Maybe",
-  "titleShazam": "Luna Say Maybe",
-  "artist": "Hatsuboshi Gakuen & Temari Tsukimura",
-  "artistSearch": "Hatsuboshi Gakuen & Temari Tsukimura",
-  "album": "Luna Say Maybe - Single",
-  "lang": "日语",
-  "tags": [
-   "动画"
-  ],
-  "genres": [
-   "Anime"
-  ],
-  "emoji": "🎵",
-  "singCount": 1,
-  "lastSung": "2026-11-18",
-  "sings": [
-   {
-    "date": "2026-11-18",
-    "bvid": "BV1SEsU6DEYi",
-    "start": 4125,
-    "end": 4237,
-    "votes": 3,
-    "evidence": "shazam×3"
-   }
-  ],
-  "link": "",
-  "clips": [],
-  "src": "",
-  "cover": "",
-  "audioStatus": "missing"
- },
- {
   "key": "897260280",
   "title": "Me",
   "titleShazam": "Me",
@@ -12222,4 +12189,4 @@ window.CHU2U_SONGS = [
   "cover": "",
   "audioStatus": "missing"
  }
-];
+];;
