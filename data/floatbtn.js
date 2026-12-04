@@ -14,14 +14,14 @@
  * 平时也可以手动改（维护\猫猫管理\ 的「主页飘窗」页 / 维护\飘窗手动更新.ps1）。
  * 注意：飘窗右上角的「×」只关掉这一次（不记本地）——访客每次刷新/重进主页都会再出现
  */
-window.CHU2U_FLOATBTN_UPDATED = "2026-11-19";
+window.CHU2U_FLOATBTN_UPDATED = "2026-12-04";
 
 window.CHU2U_FLOATBTN = {
   icon: "🎧",
-  text: "一起来听！\n《君の神様になりたい。》\n新投稿上线！",
-  hl: "《君の神様になりたい。》",
+  text: "一起来听！\n《白白粉粉洞房吧》\n新投稿上线！",
+  hl: "《白白粉粉洞房吧》",
   badge: "GO",
-  href: "https://www.bilibili.com/video/BV1xYs86bEsc/",
-  title: "一起来听！《君の神様になりたい。》新投稿上线！",
+  href: "https://www.bilibili.com/video/BV1B9kpzXE1J/",
+  title: "一起来听！《白白粉粉洞房吧》新投稿上线！",
   show: true
 };
