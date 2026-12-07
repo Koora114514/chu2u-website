@@ -314,5 +314,20 @@ window.CHU2U_RECORDS = [
        cat:"直播切片 · CLIP", t:"【羽啾chu2u】宇宙猫来给羽啾的臭袜子一起施加变美味的魔法吧😽😽😽", d:"【羽啾chu2u】宇宙猫来给羽啾的臭袜子一起施加变美味的魔法吧😽😽😽", date:"11月24日 · 看切片 →"},
       {kind:"video", uid:"10398336", link:"https://www.bilibili.com/video/BV1dmyQzTE28", cover:"images/records/item17-5.jpg",
        cat:"联动 · COLLAB", t:"绿白这波拉扯你看懂了吗？【小松绿Viridis/羽啾chu2u】", d:"绿白这波拉扯你看懂了吗？【小松绿Viridis/羽啾chu2u】", date:"11月24日 · 看切片 →"}
+    ] },
+  { no:18, tag:"第18期 · 周观测", title:"本周观测速报",
+    range:"2026.11.30 – 2026.12.06", cover:"images/records/issue18.jpg", stamp:"记录·入库",
+    lead:"本周观测站收到 5 条信号，最热的是《【道 歉 声 明】羽啾chu2u会严肃的…》（播放 15827）。",
+    items:[
+      {kind:"video", uid:"10398336", link:"https://www.bilibili.com/video/BV12okYzhEu3", cover:"images/records/item18-1.jpg",
+       cat:"直播切片 · CLIP", t:"【道 歉 声 明】羽啾chu2u会严肃的开放自己的学历【羽啾chu2u】", d:"【道 歉 声 明】羽啾chu2u会严肃的开放自己的学历【羽啾chu2u】", date:"12月5日 · 看切片 →"},
+      {kind:"video", uid:"51268685", link:"https://www.bilibili.com/video/BV1791DzMEj7", cover:"images/records/item18-2.jpg",
+       cat:"直播切片 · CLIP", t:"前两个月时长白水了,爆了!绿色转了绿白二创?开心😊【羽啾chu2u】", d:"前两个月时长白水了,爆了!绿色转了绿白二创?开心😊【羽啾chu2u】", date:"11月30日 · 看切片 →"},
+      {kind:"video", uid:"417365093", link:"https://www.bilibili.com/video/BV1zk1vz8EPY", cover:"images/records/item18-3.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】绿白be？！咋这样！我以为有爱可以跨越一切的.....", d:"【羽啾chu2u】绿白be？！咋这样！我以为有爱可以跨越一切的.....", date:"12月2日 · 看切片 →"},
+      {kind:"video", uid:"417365093", link:"https://www.bilibili.com/video/BV1Kkk1z8EPc", cover:"images/records/item18-4.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】为了活下去 连老公都叫出来了吗 你这家伙😾😾😾😾", d:"【羽啾chu2u】为了活下去 连老公都叫出来了吗 你这家伙😾😾😾😾", date:"12月3日 · 看切片 →"},
+      {kind:"video", uid:"51268685", link:"https://www.bilibili.com/video/BV1GP1QzhEyW", cover:"images/records/item18-5.jpg",
+       cat:"直播切片 · CLIP", t:"她在和谁说话😨她在和谁说话😨她在和谁说话😨【羽啾chu2u】", d:"她在和谁说话😨她在和谁说话😨她在和谁说话😨【羽啾chu2u】", date:"11月30日 · 看切片 →"}
     ] }
 ];
