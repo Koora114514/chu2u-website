@@ -35,8 +35,12 @@
      ?v= 改成「今天+时分」（YYYYMMDDHHMM，如 202609202013）——缓存版本号，
      不改浏览器会继续显示旧数据；同一天多次更新必须换新值，只用当天日期
      会撞上浏览器/Cloudflare 旧缓存（2026-09-20 实测踩坑）。 */
-window.CHU2U_CAT_UPDATED = "2026-12-03";
+window.CHU2U_CAT_UPDATED = "2026-12-07";
 window.CHU2U_CAT = [
+  {kind:"art", uid:"415381928", link:"//www.bilibili.com/opus/1279061013326462982", cover:"images/nyan/a188.jpg",
+   t:"", d:"暖笙小憨猪", date:"2026年12月7日"},
+  {kind:"art", uid:"3493257038268887", link:"//www.bilibili.com/opus/1277999361863712771", cover:"images/nyan/a189.jpg",
+   t:"✨萤火虫40th-羽啾chu2u✨", d:"十六契灵命异事务所", date:"2026年12月4日"},
   {kind:"art", uid:"60340452", link:"https://www.bilibili.com/opus/1276933088993083410", cover:"images/nyan/a141.jpg",
    t:"制作了3D羽啾", d:"空洞hollow", date:"2026年12月2日"},
   {kind:"art", uid:"33747490", link:"https://www.bilibili.com/opus/1245748516848926727", cover:"images/nyan/a142.jpg",
