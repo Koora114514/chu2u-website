@@ -329,5 +329,20 @@ window.CHU2U_RECORDS = [
        cat:"直播切片 · CLIP", t:"【羽啾chu2u】为了活下去 连老公都叫出来了吗 你这家伙😾😾😾😾", d:"【羽啾chu2u】为了活下去 连老公都叫出来了吗 你这家伙😾😾😾😾", date:"12月3日 · 看切片 →"},
       {kind:"video", uid:"51268685", link:"https://www.bilibili.com/video/BV1GP1QzhEyW", cover:"images/records/item18-5.jpg",
        cat:"直播切片 · CLIP", t:"她在和谁说话😨她在和谁说话😨她在和谁说话😨【羽啾chu2u】", d:"她在和谁说话😨她在和谁说话😨她在和谁说话😨【羽啾chu2u】", date:"11月30日 · 看切片 →"}
+    ] },
+  { no:19, tag:"第19期 · 周观测", title:"本周观测速报",
+    range:"2026.12.07 – 2026.12.13", cover:"images/records/issue19.jpg", stamp:"记录·入库",
+    lead:"本周观测站收到 5 条信号，最热的是《这个羽啾是真的考😅小松绿在大群问有没有切…》（播放 20363）。",
+    items:[
+      {kind:"video", uid:"495045064", link:"https://www.bilibili.com/video/BV1mQCqz5EmX", cover:"images/records/item19-1.jpg",
+       cat:"联动 · COLLAB", t:"这个羽啾是真的考😅小松绿在大群问有没有切片老师可以做切片 羽啾自告奋勇：我可以免费做🙋🏻‍♂️【小松绿Viridis】", d:"这个羽啾是真的考😅小松绿在大群问有没有切片老师可以做切片 羽啾自告奋勇：我可以免费做🙋🏻‍♂️【…", date:"12月9日 · 看切片 →"},
+      {kind:"video", uid:"10398336", link:"https://www.bilibili.com/video/BV1gWkXzdEP2", cover:"images/records/item19-2.jpg",
+       cat:"直播切片 · CLIP", t:"我朋友给女主播表白被人家反手挂微博笑话了，我该怎么安慰她呀【羽啾chu2u】", d:"我朋友给女主播表白被人家反手挂微博笑话了，我该怎么安慰她呀【羽啾chu2u】", date:"12月7日 · 看切片 →"},
+      {kind:"video", uid:"523220443", link:"https://www.bilibili.com/video/BV1D7CozuEfd", cover:"images/records/item19-3.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】穿了厚底鞋怕脚臭拒绝和枝堇上床", d:"【羽啾chu2u】穿了厚底鞋怕脚臭拒绝和枝堇上床", date:"12月11日 · 看切片 →"},
+      {kind:"video", uid:"361336437", link:"https://www.bilibili.com/video/BV1cNkRz2EZo", cover:"images/records/item19-4.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】『5:20AM 』俺是荷兰嘞！羽啾已加入战场！", d:"【羽啾chu2u】『5:20AM 』俺是荷兰嘞！羽啾已加入战场！", date:"12月7日 · 看切片 →"},
+      {kind:"video", uid:"523220443", link:"https://www.bilibili.com/video/BV1YSCnzrEq5", cover:"images/records/item19-5.jpg",
+       cat:"联动 · COLLAB", t:"【羽啾chu2u】可是羽啾也太🐢了吧🥺十六前辈也喜欢我，小松绿喜欢喜欢我的人没问题", d:"【羽啾chu2u】可是羽啾也太🐢了吧🥺十六前辈也喜欢我，小松绿喜欢喜欢我的人没问题", date:"12月11日 · 看切片 →"}
     ] }
 ];
