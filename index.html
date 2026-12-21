@@ -231,7 +231,7 @@
     <h2><span class="no">QUEST</span>每周计划</h2>
   </div>
   <div class="wk-head reveal">
-    <span class="wk-status"><span class="dot" aria-hidden="true"></span><span id="planWhen">更新于 <span class="wk-date">2026年12月3日</span></span></span>
+    <span class="wk-status"><span class="dot" aria-hidden="true"></span><span id="planWhen">更新于 <span class="wk-date">2026年12月21日</span></span></span>
     <h2 class="wk-title">本周计划</h2>
     <p class="wk-sub">周表内容来自主页置顶动态的第一张图，每周自动检查一次，置顶动态更新后自动抓取替换。</p>
     <ul class="wk-list">
@@ -255,7 +255,7 @@
                别手工把它改成 <picture> —— 浏览器的 <source> 优先级高于 <img src>，
                会把下面那套「悬停换高清图」的状态机打死（实测改 img.src 完全失效）。
              同时把上方「更新于 X年X月X日」改成抓取/上传那天的日期 -->
-        <img id="weekImg" src="images/schedule-week.webp?v=202612030053" alt="本周周表照片" referrerpolicy="no-referrer" loading="lazy" decoding="async">
+        <img id="weekImg" src="images/schedule-week.webp?v=202612211627" alt="本周周表照片" referrerpolicy="no-referrer" loading="lazy" decoding="async">
         <div class="wk-q" id="weekFail" hidden>？</div>
       </div>
     </div>
@@ -488,7 +488,7 @@
 <!-- 观测记录数据（每周一自动更新维护；内容见该文件的注释说明；?v= 日期每次更新数据时改成当天，绕过浏览器缓存） -->
 <!-- 首页首屏 + 公开档案的内容数据（手动维护，用 维护\猫猫管理\ 的「🏠 首页与公开档案」页改） -->
 <script src="data/profile.js?v=202611272237"></script>
-<script src="data/records.js?v=202612150717"></script>
+<script src="data/records.js?v=202612210950"></script>
 <!-- 猫猫宇宙论特辑！数据（每周一自动更新维护；内容见该文件的注释说明；?v= 同上） -->
 <script src="data/nyanya.js?v=202612150708"></script>
 <!-- 嘘，这是啾啾和宇宙猫的秘密 · 彩蛋数据（手动维护，用 维护\彩蛋手动更新.ps1 或直接改该文件） -->
@@ -1162,8 +1162,8 @@
     var KEY  = "chu2u-week-v2";          /* 远程抓取缓存 {id, img, ts, week} */
     var DKEY = "chu2u-week-drop";        /* 拖入图片缓存 {img, ts} */
     var UID = "2138961136";
-    var LOCAL = "images/schedule-week.webp?v=202612030053";      /* 静止显示版（1140px 素材按 570px 显示）；?v= 由维护脚本换图时自动改日期，绕过浏览器缓存 */
-    var FULL  = "images/schedule-week-full.webp?v=202612030053"; /* 无损原图（悬停与单击大图共用） */
+    var LOCAL = "images/schedule-week.webp?v=202612211627";      /* 静止显示版（1140px 素材按 570px 显示）；?v= 由维护脚本换图时自动改日期，绕过浏览器缓存 */
+    var FULL  = "images/schedule-week-full.webp?v=202612211627"; /* 无损原图（悬停与单击大图共用） */
     var when    = document.getElementById("planWhen");
     var img     = document.getElementById("weekImg");
     var fail    = document.getElementById("weekFail");

@@ -344,5 +344,20 @@ window.CHU2U_RECORDS = [
        cat:"直播切片 · CLIP", t:"【羽啾chu2u】『5:20AM 』俺是荷兰嘞！羽啾已加入战场！", d:"【羽啾chu2u】『5:20AM 』俺是荷兰嘞！羽啾已加入战场！", date:"12月7日 · 看切片 →"},
       {kind:"video", uid:"523220443", link:"https://www.bilibili.com/video/BV1YSCnzrEq5", cover:"images/records/item19-5.jpg",
        cat:"联动 · COLLAB", t:"【羽啾chu2u】可是羽啾也太🐢了吧🥺十六前辈也喜欢我，小松绿喜欢喜欢我的人没问题", d:"【羽啾chu2u】可是羽啾也太🐢了吧🥺十六前辈也喜欢我，小松绿喜欢喜欢我的人没问题", date:"12月11日 · 看切片 →"}
+    ] },
+  { no:20, tag:"第20期 · 周观测", title:"本周观测速报",
+    range:"2026.12.14 – 2026.12.20", cover:"images/records/issue20.jpg", stamp:"记录·入库",
+    lead:"本周观测站收到 5 条信号，最热的是《287密室罗生门！看懂的能去破解费城枪击…》（播放 17724）。",
+    items:[
+      {kind:"video", uid:"10398336", link:"https://www.bilibili.com/video/BV1vgUczNEW4", cover:"images/records/item20-1.jpg",
+       cat:"联动 · COLLAB", t:"287密室罗生门！看懂的能去破解费城枪击案了【小松绿Viridis/羽啾chu2u/枝堇Sumire】", d:"287密室罗生门！看懂的能去破解费城枪击案了【小松绿Viridis/羽啾chu2u/枝堇Sumi…", date:"12月14日 · 看切片 →"},
+      {kind:"video", uid:"361336437", link:"https://www.bilibili.com/video/BV1nMUjzQEKN", cover:"images/records/item20-2.jpg",
+       cat:"联动 · COLLAB", t:"羽啾脱鞋了🤮臭脚吸引粥批小松绿 这就是你的计划吗【小松绿Viridis/十六萤Izayoi/羽啾chu2u】", d:"羽啾脱鞋了🤮臭脚吸引粥批小松绿 这就是你的计划吗【小松绿Viridis/十六萤Izayoi/羽啾…", date:"12月20日 · 看切片 →"},
+      {kind:"video", uid:"523220443", link:"https://www.bilibili.com/video/BV1P2C9zXE5k", cover:"images/records/item20-3.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】在密室趁黑摸别人咪咪，结果没人承认被摸，难道密室真有鬼", d:"【羽啾chu2u】在密室趁黑摸别人咪咪，结果没人承认被摸，难道密室真有鬼", date:"12月14日 · 看切片 →"},
+      {kind:"video", uid:"417365093", link:"https://www.bilibili.com/video/BV1zNUczBE3z", cover:"images/records/item20-4.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】还有隐藏款？开盲盒想开一个枼绿素结果开出来个黑色的", d:"【羽啾chu2u】还有隐藏款？开盲盒想开一个枼绿素结果开出来个黑色的", date:"12月14日 · 看切片 →"},
+      {kind:"video", uid:"4805744", link:"https://www.bilibili.com/video/BV1jxmUziEUu", cover:"images/records/item20-5.jpg",
+       cat:"直播切片 · CLIP", t:"《羽啾chu2u都干了哪些坏事？》（2026）", d:"《羽啾chu2u都干了哪些坏事？》（2026）", date:"12月16日 · 看切片 →"}
     ] }
 ];
