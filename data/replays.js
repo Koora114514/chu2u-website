@@ -26,7 +26,7 @@
    - 更新本文件后，把 log.html 里 data/replays.js 那个 <script src> 的
      ?v= 改成「今天+时分」（YYYYMMDDHHMM）——缓存版本号，同一天多次更新
      必须换新值，只用当天日期会撞上浏览器/Cloudflare 旧缓存。 */
-window.CHU2U_REPLAYS_UPDATED = "2026-12-11";
+window.CHU2U_REPLAYS_UPDATED = "2026-12-21";
 window.CHU2U_REPLAY_TAGS = ["杂谈", "歌回", "游戏", "联动", "电台", "特别回", "突击", "水时长"];
 /* 分类配色（2026-10-03 用户定：特别回偏红、电台偏黄，其余参考电台软件；未知分类用灰色兜底） */
 window.CHU2U_REPLAY_TAG_COLORS = {
@@ -36,6 +36,22 @@ window.CHU2U_REPLAY_TAG_COLORS = {
 /* 栏目介绍（显示在「啾啾出勤记录！」大标题下方；\n 换行；可在管理台「录播站」里编辑） */
 window.CHU2U_REPLAY_INTRO = "这里是啾啾的出勤记录档案库！该页面会每日上午十点自动收录新录播，若出现意外情况则会进行手动维护~\n单点一场即可播放，内容类型tag为个人粗略标记，如有异常请及时反馈！点击「24h 连播」就能当电台一直听下去 ⭐\n录播内容将以录播man芋泥咕咕茶为主，同时也推荐观看录播man：恩仙仙/录播酱从小就很可爱qwq";
 window.CHU2U_REPLAYS = [
+  {bvid:"BV1WfUszSEsr", t:"⭐三魂巡礼!⭐", cover:"images/replays/r120.jpg",
+   y:2026, mo:12, d:20, h:22, mi:47, sec:15277, pages:3, pdurs:"5401,5401,4475", tags:"", pin:false},
+  {bvid:"BV11vUWzjE5w", t:"⭐悠哉pokopia⭐", cover:"images/replays/r120.jpg",
+   y:2026, mo:12, d:20, h:16, mi:43, sec:12444, pages:3, pdurs:"5402,5405,1637", tags:"", pin:false},
+  {bvid:"BV1EdUjzSEsc", t:"⭐三魂巡礼!⭐", cover:"images/replays/r120.jpg",
+   y:2026, mo:12, d:19, h:22, mi:48, sec:14553, pages:3, pdurs:"5404,5402,3747", tags:"", pin:false},
+  {bvid:"BV1Y1ULzqEAZ", t:"⭐惬意午后，饭后闲步⭐", cover:"images/replays/r120.jpg",
+   y:2026, mo:12, d:19, h:16, mi:38, sec:12991, pages:3, pdurs:"5403,5405,2183", tags:"", pin:false},
+  {bvid:"BV1N7Uiz7EVH", t:"⭐芙娅之魂!⭐", cover:"images/replays/r120.jpg",
+   y:2026, mo:12, d:18, h:22, mi:48, sec:16645, pages:4, pdurs:"5404,5404,5405,432", tags:"", pin:false},
+  {bvid:"BV1ELUtz2EjA", t:"⭐悠闲暖暖啾来⭐!", cover:"images/replays/r120.jpg",
+   y:2026, mo:12, d:17, h:23, mi:48, sec:2054, pages:1, pdurs:"2054", tags:"", pin:false},
+  {bvid:"BV15amUzaEu9", t:"⭐年度总结颁奖仪式⭐", cover:"images/replays/r120.jpg",
+   y:2026, mo:12, d:16, h:16, mi:14, sec:8216, pages:2, pdurs:"3919,4297", tags:"", pin:false},
+  {bvid:"BV1igUczNEv5", t:"⭐啾来杂谈!⭐", cover:"images/replays/r120.jpg",
+   y:2026, mo:12, d:14, h:23, mi:43, sec:7521, pages:2, pdurs:"5401,2120", tags:"", pin:false},
   {bvid:"BV1X7CozuEu6", t:"⭐啾来杂谈!⭐", cover:"images/replays/r119.jpg",
    y:2026, mo:12, d:11, h:23, mi:47, sec:5404, pages:1, pdurs:"5404", tags:"", pin:false},
   {bvid:"BV1tPCHzwEnn", t:"⭐啾来杂谈学歌!⭐", cover:"images/replays/r119.jpg",
