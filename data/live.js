@@ -1,1 +1,1 @@
-window.CHU2U_LIVE={"live":true,"title":"⭐希望我的荞麦面永远吃不完⭐","online":17600,"area":"虚拟主播","start":1798034163,"checked":"2026-12-23 21:58:01"};
+window.CHU2U_LIVE={"live":false,"title":"⭐希望我的荞麦面永远吃不完⭐","online":0,"area":"虚拟主播","start":-1,"checked":"2026-12-24 00:44:15"};
