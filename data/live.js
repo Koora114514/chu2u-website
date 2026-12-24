@@ -1,1 +1,1 @@
-window.CHU2U_LIVE={"live":true,"title":"⭐苹安夜!⭐","online":7034,"area":"虚拟主播","start":1798120585,"checked":"2026-12-24 21:58:01"};
+window.CHU2U_LIVE={"live":false,"title":"⭐苹安夜!⭐","online":0,"area":"虚拟主播","start":-1,"checked":"2026-12-25 00:14:01"};
