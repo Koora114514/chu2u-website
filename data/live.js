@@ -1,1 +1,1 @@
-window.CHU2U_LIVE={"live":true,"title":"⭐惬意午后⭐","online":0,"area":"虚拟主播","start":1798379989,"checked":"2026-12-27 22:00:00"};
+window.CHU2U_LIVE={"live":true,"title":"⭐惬意晚后⭐","online":90490,"area":"虚拟主播","start":1798379989,"checked":"2026-12-28 01:08:01"};
