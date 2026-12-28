@@ -359,5 +359,20 @@ window.CHU2U_RECORDS = [
        cat:"直播切片 · CLIP", t:"【羽啾chu2u】还有隐藏款？开盲盒想开一个枼绿素结果开出来个黑色的", d:"【羽啾chu2u】还有隐藏款？开盲盒想开一个枼绿素结果开出来个黑色的", date:"12月14日 · 看切片 →"},
       {kind:"video", uid:"4805744", link:"https://www.bilibili.com/video/BV1jxmUziEUu", cover:"images/records/item20-5.jpg",
        cat:"直播切片 · CLIP", t:"《羽啾chu2u都干了哪些坏事？》（2026）", d:"《羽啾chu2u都干了哪些坏事？》（2026）", date:"12月16日 · 看切片 →"}
+    ] },
+  { no:21, tag:"第21期 · 周观测", title:"本周观测速报",
+    range:"2026.12.21 – 2026.12.27", cover:"images/records/issue21.jpg", stamp:"记录·入库",
+    lead:"本周观测站收到 5 条信号，最热的是《【羽啾chu2u】被亲戚问什么时候找男朋…》（播放 13229）。",
+    items:[
+      {kind:"video", uid:"523220443", link:"https://www.bilibili.com/video/BV1AoUoz3EkC", cover:"images/records/item21-1.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】被亲戚问什么时候找男朋友，找男朋友好麻烦啊还要多花钱", d:"【羽啾chu2u】被亲戚问什么时候找男朋友，找男朋友好麻烦啊还要多花钱", date:"12月21日 · 看切片 →"},
+      {kind:"video", uid:"10398336", link:"https://www.bilibili.com/video/BV18RSxzNE6z", cover:"images/records/item21-2.jpg",
+       cat:"直播切片 · CLIP", t:"以防你不知道，羽啾chu2u已经关注了久远澪00【羽啾chu2u】", d:"以防你不知道，羽啾chu2u已经关注了久远澪00【羽啾chu2u】", date:"12月24日 · 看切片 →"},
+      {kind:"video", uid:"9553689", link:"https://www.bilibili.com/video/BV1eoSEzDEYE", cover:"images/records/item21-3.jpg",
+       cat:"直播切片 · CLIP", t:"【咲间妮娜/羽啾chu2u】唉 又是slg", d:"【咲间妮娜/羽啾chu2u】唉 又是slg", date:"12月27日 · 看切片 →"},
+      {kind:"video", uid:"10398336", link:"https://www.bilibili.com/video/BV1zbSHziE49", cover:"images/records/item21-4.jpg",
+       cat:"直播切片 · CLIP", t:"【羽啾chu2u】看绿白二创看傻直呼太劲了：我真的爱她吗？我真的恨她吗？", d:"【羽啾chu2u】看绿白二创看傻直呼太劲了：我真的爱她吗？我真的恨她吗？", date:"12月24日 · 看切片 →"},
+      {kind:"video", uid:"361336437", link:"https://www.bilibili.com/video/BV12PUCzuEL1", cover:"images/records/item21-5.jpg",
+       cat:"直播切片 · CLIP", t:"哪来的死夹子😓第二人格暴力炸金😅这羽啾扎啤吧下次直播有得笑了【羽啾chu2u】", d:"哪来的死夹子😓第二人格暴力炸金😅这羽啾扎啤吧下次直播有得笑了【羽啾chu2u】", date:"12月22日 · 看切片 →"}
     ] }
 ];
