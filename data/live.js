@@ -1,1 +1,1 @@
-window.CHU2U_LIVE={"live":true,"title":"⭐一起看新人!⭐","online":0,"area":"虚拟主播","start":1798714723,"checked":"2026-12-31 19:00:02"};
+window.CHU2U_LIVE={"live":false,"title":"⭐一起看新人!⭐","online":0,"area":"虚拟主播","start":-1,"checked":"2027-01-01 01:04:01"};
