@@ -26,7 +26,7 @@
    - 更新本文件后，把 log.html 里 data/replays.js 那个 <script src> 的
      ?v= 改成「今天+时分」（YYYYMMDDHHMM）——缓存版本号，同一天多次更新
      必须换新值，只用当天日期会撞上浏览器/Cloudflare 旧缓存。 */
-window.CHU2U_REPLAYS_UPDATED = "2026-12-21";
+window.CHU2U_REPLAYS_UPDATED = "2027-01-02";
 window.CHU2U_REPLAY_TAGS = ["杂谈", "歌回", "游戏", "联动", "电台", "特别回", "突击", "水时长"];
 /* 分类配色（2026-10-03 用户定：特别回偏红、电台偏黄，其余参考电台软件；未知分类用灰色兜底） */
 window.CHU2U_REPLAY_TAG_COLORS = {
@@ -36,6 +36,34 @@ window.CHU2U_REPLAY_TAG_COLORS = {
 /* 栏目介绍（显示在「啾啾出勤记录！」大标题下方；\n 换行；可在管理台「录播站」里编辑） */
 window.CHU2U_REPLAY_INTRO = "这里是啾啾的出勤记录档案库！该页面会每日上午十点自动收录新录播，若出现意外情况则会进行手动维护~\n单点一场即可播放，内容类型tag为个人粗略标记，如有异常请及时反馈！点击「24h 连播」就能当电台一直听下去 ⭐\n录播内容将以录播man芋泥咕咕茶为主，同时也推荐观看录播man：恩仙仙/录播酱从小就很可爱qwq";
 window.CHU2U_REPLAYS = [
+  {bvid:"BV1QD2qzdEcV", t:"⭐三角粥新体验!⭐", cover:"images/replays/r121.jpg",
+   y:2027, mo:1, d:1, h:23, mi:36, sec:9623, pages:3, pdurs:"5405,1846,2372", tags:"", pin:false},
+  {bvid:"BV1ME2tzoEiz", t:"⭐一起看新人!⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:31, h:20, mi:39, sec:21865, pages:5, pdurs:"5401,5402,5405,5405,252", tags:"", pin:false},
+  {bvid:"BV1BZ2SzzEyW", t:"⭐时光时光慢些吧⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:31, h:14, mi:51, sec:7729, pages:2, pdurs:"5403,2326", tags:"", pin:false},
+  {bvid:"BV1nn2gzaEqF", t:"⭐轻轻松松!⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:29, h:23, mi:45, sec:14924, pages:3, pdurs:"5405,5403,4116", tags:"", pin:false},
+  {bvid:"BV1uh2wzXEjd", t:"⭐饭后闲步⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:28, h:23, mi:41, sec:9705, pages:2, pdurs:"5401,4304", tags:"", pin:false},
+  {bvid:"BV1dD1ZzpECu", t:"⭐惬意午后⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:28, h:15, mi:41, sec:11341, pages:3, pdurs:"5404,5402,535", tags:"", pin:false},
+  {bvid:"BV1aV2EzuEsK", t:"⭐惬意午后⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:27, h:23, mi:35, sec:15004, pages:3, pdurs:"5403,5403,4198", tags:"", pin:false},
+  {bvid:"BV1F527zSEdM", t:"⭐惬意午后⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:27, h:15, mi:48, sec:15355, pages:3, pdurs:"5404,5405,4546", tags:"", pin:false},
+  {bvid:"BV1arSJzSEoy", t:"⭐晚上嚎鸭!⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:26, h:23, mi:40, sec:15148, pages:3, pdurs:"5403,5403,4342", tags:"", pin:false},
+  {bvid:"BV16NSuzeEbV", t:"⭐圣诞节惹⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:25, h:22, mi:15, sec:7986, pages:2, pdurs:"5403,2583", tags:"", pin:false},
+  {bvid:"BV1dMStz5E3T", t:"⭐苹安夜!⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:24, h:23, mi:41, sec:8212, pages:2, pdurs:"5401,2811", tags:"", pin:false},
+  {bvid:"BV1pGUXzREFd", t:"⭐希望我的荞麦面永远吃不完⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:23, h:23, mi:42, sec:9945, pages:2, pdurs:"5401,4544", tags:"", pin:false},
+  {bvid:"BV1LcU6zyEQr", t:"⭐希望我的荞麦面永远吃不完⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:22, h:16, mi:46, sec:7738, pages:2, pdurs:"5404,2334", tags:"", pin:false},
+  {bvid:"BV1HaSAzQESM", t:"⭐希望我的荞麦面永远吃不完⭐", cover:"images/replays/r121.jpg",
+   y:2026, mo:12, d:21, h:23, mi:40, sec:8805, pages:2, pdurs:"5403,3402", tags:"", pin:false},
   {bvid:"BV1WfUszSEsr", t:"⭐三魂巡礼!⭐", cover:"images/replays/r120.jpg",
    y:2026, mo:12, d:20, h:22, mi:47, sec:15277, pages:3, pdurs:"5401,5401,4475", tags:"", pin:false},
   {bvid:"BV11vUWzjE5w", t:"⭐悠哉pokopia⭐", cover:"images/replays/r120.jpg",
