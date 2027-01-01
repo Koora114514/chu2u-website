@@ -35,8 +35,10 @@
      ?v= 改成「今天+时分」（YYYYMMDDHHMM，如 202609202013）——缓存版本号，
      不改浏览器会继续显示旧数据；同一天多次更新必须换新值，只用当天日期
      会撞上浏览器/Cloudflare 旧缓存（2026-09-20 实测踩坑）。 */
-window.CHU2U_CAT_UPDATED = "2026-12-14";
+window.CHU2U_CAT_UPDATED = "2026-12-28";
 window.CHU2U_CAT = [
+  {kind:"art", uid:"33747490", link:"//www.bilibili.com/opus/1285329054284644359", cover:"images/nyan/a192.jpg",
+   t:"🎄圣诞快乐🎄", d:"海圻圻圻", date:"2026年12月24日"},
   {kind:"art", uid:"33747490", link:"//www.bilibili.com/opus/1279069092155752498", cover:"images/nyan/a190.jpg",
    t:"又是新的表情耶", d:"海圻圻圻", date:"2026年12月7日"},
   {kind:"art", uid:"3493257038268887", link:"//www.bilibili.com/opus/1277999722646208531", cover:"images/nyan/a191.jpg",
