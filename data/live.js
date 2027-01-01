@@ -1,1 +1,1 @@
-window.CHU2U_LIVE={"live":true,"title":"⭐Z.A.T.A.N⭐","online":66765,"area":"虚拟主播","start":1798811589,"checked":"2027-01-01 23:14:01"};
+window.CHU2U_LIVE={"live":false,"title":"⭐Z.A.T.A.N⭐","online":0,"area":"虚拟主播","start":-1,"checked":"2027-01-02 00:36:01"};
